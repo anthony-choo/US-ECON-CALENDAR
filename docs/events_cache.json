@@ -8,18 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "986c49dc-f2db-4193-ad9c-54f414b1a163"
-  },
-  "BLS|2026-12-10|CPI": {
-    "title": "CPI",
-    "impact": "High",
-    "dt_utc": "2026-12-10T13:30:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "BLS",
-    "country": "US",
-    "uid": "8568c444-2812-43b8-b601-a80052bbc83a"
+    "uid": "5b9e22d1-5138-47e8-87d8-84eafabc773f"
   },
   "BLS|2026-12-15|PPI": {
     "title": "PPI",
@@ -30,7 +19,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "3e407a73-2b7f-474a-8a04-99a003991183"
+    "uid": "21e6a25a-d201-4cd7-a035-96cb5c5268e2"
   },
   "BLS|2026-12-17|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -41,95 +30,73 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "6764e398-5c5b-46ab-9ebe-96b33f92ce90"
+    "uid": "e2d43996-d262-4f14-b839-155c72920622"
   },
-  "FF|USD|12-01-2026|1500|ism manufacturing pmi": {
-    "title": "ISM Manufacturing PMI",
-    "impact": "Medium",
-    "dt_utc": "2026-12-01T20:00:00+00:00",
-    "all_day": false,
-    "forecast": "55.0",
-    "previous": "55.5",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "f9a3dc72-193a-41f5-9f41-ac5131bfdfbf"
-  },
-  "FF|USD|12-01-2026|1500|jolts job openings": {
-    "title": "JOLTS Job Openings",
-    "impact": "Medium",
-    "dt_utc": "2026-12-01T20:00:00+00:00",
-    "all_day": false,
-    "forecast": "7.44M",
-    "previous": "7.52M",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "816e6af1-3d62-497e-893a-0405b3c7c2e6"
-  },
-  "FF|USD|12-03-2026|1500|ism services pmi": {
-    "title": "ISM Services PMI",
-    "impact": "Medium",
-    "dt_utc": "2026-12-03T20:00:00+00:00",
-    "all_day": false,
-    "forecast": "54.6",
-    "previous": "54.5",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "aaf730cd-f073-4bcc-8a0d-2902522acd57"
-  },
-  "FF|USD|12-04-2026|1330|average hourly earnings mm": {
-    "title": "Average Hourly Earnings m/m",
+  "FF|USD|12-09-2026|1900|federal funds rate": {
+    "title": "Federal Funds Rate",
     "impact": "High",
-    "dt_utc": "2026-12-04T18:30:00+00:00",
+    "dt_utc": "2026-12-10T00:00:00+00:00",
     "all_day": false,
-    "forecast": "0.3%",
-    "previous": "0.4%",
+    "forecast": "4.25%",
+    "previous": "4.00%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "6cab948f-705d-4615-9f92-225d155c4ad9"
+    "uid": "36fb71d2-394f-4922-a733-3efe577c378f"
   },
-  "FF|USD|12-04-2026|1330|nonfarm employment change": {
-    "title": "Non-Farm Employment Change",
+  "FF|USD|12-09-2026|1900|fomc economic projections": {
+    "title": "FOMC Economic Projections",
     "impact": "High",
-    "dt_utc": "2026-12-04T18:30:00+00:00",
-    "all_day": false,
-    "forecast": "92K",
-    "previous": "165K",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "874a115b-e7b1-4ee6-8e6b-8f3066b31751"
-  },
-  "FF|USD|12-04-2026|1330|unemployment rate": {
-    "title": "Unemployment Rate",
-    "impact": "High",
-    "dt_utc": "2026-12-04T18:30:00+00:00",
-    "all_day": false,
-    "forecast": "4.1%",
-    "previous": "4.1%",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "3435eec0-b584-4799-aacd-08e0fe4e2100"
-  },
-  "FF|USD|12-04-2026|1500|prelim uom consumer sentiment": {
-    "title": "Prelim UoM Consumer Sentiment",
-    "impact": "Medium",
-    "dt_utc": "2026-12-04T20:00:00+00:00",
-    "all_day": false,
-    "forecast": "53.4",
-    "previous": "51.0",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "00c8c855-c215-43b9-8d8b-40b4a009b013"
-  },
-  "FOMC|2026-12-09": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2026-12-09T19:00:00+00:00",
+    "dt_utc": "2026-12-10T00:00:00+00:00",
     "all_day": false,
     "forecast": "",
     "previous": "",
-    "source": "Federal Reserve",
+    "source": "ForexFactory",
     "country": "US",
-    "uid": "2e33abe1-dcb5-405a-906c-d53ab928f3f6"
+    "uid": "54260ed9-68e9-4d81-a9de-ea61754b601e"
+  },
+  "FF|USD|12-10-2026|1330|core cpi mm": {
+    "title": "Core CPI m/m",
+    "impact": "High",
+    "dt_utc": "2026-12-10T18:30:00+00:00",
+    "all_day": false,
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "fabe6490-cecf-4068-984c-0c03079baf22"
+  },
+  "FF|USD|12-11-2026|1900|fomc member waller speaks": {
+    "title": "FOMC Member Waller Speaks",
+    "impact": "Medium",
+    "dt_utc": "2026-12-12T00:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "de367678-3c2d-4a8d-9595-b8efd57bd010"
+  },
+  "BLS|2026-12-01|JOLTS": {
+    "title": "JOLTS",
+    "impact": "Medium",
+    "dt_utc": "2026-12-01T15:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "BLS",
+    "country": "US",
+    "uid": "a2991dbc-550f-427c-b0bf-cd7ad78053b0"
+  },
+  "BLS|2026-12-04|Non-Farm Payrolls": {
+    "title": "Non-Farm Payrolls",
+    "impact": "High",
+    "dt_utc": "2026-12-04T13:30:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "BLS",
+    "country": "US",
+    "uid": "ebe3958e-6b2f-4c15-a72e-5b7faa49a20a"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -140,7 +107,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "975fa18e-39d9-4323-aa3d-fdd396824eb6"
+    "uid": "b33334ed-9b25-422a-9c2f-2835a8d470da"
   },
   "BEA|2026-12-23|PCE / Personal Income|12": {
     "title": "PCE / Personal Income",
@@ -151,7 +118,29 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "27853db0-6485-4940-972a-9575cec31e55"
+    "uid": "f865e18c-a41e-4aca-acb7-f146e7aeea26"
+  },
+  "ISM|ISM|2026-12-01": {
+    "title": "ISM Manufacturing PMI",
+    "impact": "Medium",
+    "dt_utc": "2026-12-01T15:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ISM",
+    "country": "US",
+    "uid": "15fa7e9c-6899-49df-b838-cb3fbd3139bb"
+  },
+  "ISM|ISM|2026-12-03": {
+    "title": "ISM Services PMI",
+    "impact": "Medium",
+    "dt_utc": "2026-12-03T15:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ISM",
+    "country": "US",
+    "uid": "9fb6ee46-ff76-42c0-8efd-0163a5feb221"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -162,7 +151,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "77b9e048-c435-4f24-82a5-c7da6918be53"
+    "uid": "2c510c67-09ca-453b-9fb7-606c2a0db216"
   },
   "UOM|Prelim|2026-12-11": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -173,7 +162,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "4eb930ae-db8b-43a6-b190-33c8c10a092d"
+    "uid": "acc19306-237e-4c5e-8429-7fe04db8eedf"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -184,6 +173,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "b37e0829-0cac-4756-8e28-516efafb7f6f"
+    "uid": "217b352c-7689-4a52-a5d8-7837d2aefa10"
   }
 }
