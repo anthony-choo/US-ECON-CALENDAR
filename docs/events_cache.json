@@ -8,7 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "5b9e22d1-5138-47e8-87d8-84eafabc773f"
+    "uid": "60c2ac75-1c5a-4946-b6ca-33c95139f36b"
   },
   "BLS|2026-12-15|PPI": {
     "title": "PPI",
@@ -19,7 +19,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "21e6a25a-d201-4cd7-a035-96cb5c5268e2"
+    "uid": "aeb7a3d0-a9a6-4bfe-b1ff-23dba77bbe4b"
   },
   "BLS|2026-12-17|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -30,51 +30,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e2d43996-d262-4f14-b839-155c72920622"
-  },
-  "FF|USD|12-09-2026|1900|federal funds rate": {
-    "title": "Federal Funds Rate",
-    "impact": "High",
-    "dt_utc": "2026-12-10T00:00:00+00:00",
-    "all_day": false,
-    "forecast": "4.25%",
-    "previous": "4.00%",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "36fb71d2-394f-4922-a733-3efe577c378f"
-  },
-  "FF|USD|12-09-2026|1900|fomc economic projections": {
-    "title": "FOMC Economic Projections",
-    "impact": "High",
-    "dt_utc": "2026-12-10T00:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "54260ed9-68e9-4d81-a9de-ea61754b601e"
-  },
-  "FF|USD|12-10-2026|1330|core cpi mm": {
-    "title": "Core CPI m/m",
-    "impact": "High",
-    "dt_utc": "2026-12-10T18:30:00+00:00",
-    "all_day": false,
-    "forecast": "0.2%",
-    "previous": "0.3%",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "fabe6490-cecf-4068-984c-0c03079baf22"
-  },
-  "FF|USD|12-11-2026|1900|fomc member waller speaks": {
-    "title": "FOMC Member Waller Speaks",
-    "impact": "Medium",
-    "dt_utc": "2026-12-12T00:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "de367678-3c2d-4a8d-9595-b8efd57bd010"
+    "uid": "d80aa494-73eb-43e8-a2a4-0d90b3ac0d21"
   },
   "BLS|2026-12-01|JOLTS": {
     "title": "JOLTS",
@@ -85,7 +41,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "a2991dbc-550f-427c-b0bf-cd7ad78053b0"
+    "uid": "6cf33f20-f0f5-4618-b11c-7bb0a4e5e0d8"
   },
   "BLS|2026-12-04|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -96,7 +52,51 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "ebe3958e-6b2f-4c15-a72e-5b7faa49a20a"
+    "uid": "d96000bd-30a0-43e2-9c09-9078c14d96f7"
+  },
+  "FF|USD|12-09-2026|1900|federal funds rate": {
+    "title": "Federal Funds Rate",
+    "impact": "High",
+    "dt_utc": "2026-12-10T00:00:00+00:00",
+    "all_day": false,
+    "forecast": "4.25%",
+    "previous": "4.00%",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "b4d334dc-bbcf-434b-9061-f0e4b217916f"
+  },
+  "FF|USD|12-09-2026|1900|fomc economic projections": {
+    "title": "FOMC Economic Projections",
+    "impact": "High",
+    "dt_utc": "2026-12-10T00:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "e407c1f0-fa37-4fc3-a6b0-02510c54f7fc"
+  },
+  "FF|USD|12-10-2026|1330|core cpi mm": {
+    "title": "Core CPI m/m",
+    "impact": "High",
+    "dt_utc": "2026-12-10T18:30:00+00:00",
+    "all_day": false,
+    "forecast": "0.2%",
+    "previous": "0.3%",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "49564a78-cf6f-473a-b0c4-859e681e9116"
+  },
+  "FF|USD|12-11-2026|1900|fomc member waller speaks": {
+    "title": "FOMC Member Waller Speaks",
+    "impact": "Medium",
+    "dt_utc": "2026-12-12T00:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "c23ab2e7-9483-415b-a963-e97d65bc89a0"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -107,7 +107,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "b33334ed-9b25-422a-9c2f-2835a8d470da"
+    "uid": "45219718-9fa9-463a-a444-a71329abde13"
   },
   "BEA|2026-12-23|PCE / Personal Income|12": {
     "title": "PCE / Personal Income",
@@ -118,7 +118,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "f865e18c-a41e-4aca-acb7-f146e7aeea26"
+    "uid": "379b46e5-5969-4f0d-9f1c-25df8adc0072"
   },
   "ISM|ISM|2026-12-01": {
     "title": "ISM Manufacturing PMI",
@@ -129,7 +129,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "15fa7e9c-6899-49df-b838-cb3fbd3139bb"
+    "uid": "413e9d35-825a-4dd5-b0c4-db36067a59fa"
   },
   "ISM|ISM|2026-12-03": {
     "title": "ISM Services PMI",
@@ -140,7 +140,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "9fb6ee46-ff76-42c0-8efd-0163a5feb221"
+    "uid": "c6242604-4daf-44f6-8ba5-5b12cae715d0"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -151,7 +151,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "2c510c67-09ca-453b-9fb7-606c2a0db216"
+    "uid": "688d6e44-da71-4849-9ceb-0bca570779ba"
   },
   "UOM|Prelim|2026-12-11": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -162,7 +162,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "acc19306-237e-4c5e-8429-7fe04db8eedf"
+    "uid": "550de7e0-c3eb-4094-9532-ef7a4546f342"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -173,6 +173,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "217b352c-7689-4a52-a5d8-7837d2aefa10"
+    "uid": "c4636b33-993a-42ae-8cb0-22ac0d374fd0"
   }
 }
