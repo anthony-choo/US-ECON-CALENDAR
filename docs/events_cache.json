@@ -8,7 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "c4efb7ed-10df-4e21-8c5a-dadc5433d22d"
+    "uid": "3fd624ba-32e7-406f-be67-d8af30d3d26e"
   },
   "BLS|2026-12-15|PPI": {
     "title": "PPI",
@@ -19,7 +19,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "8a7b1c03-62dd-46e5-b83f-0d85f15b4ef0"
+    "uid": "fb7dfd72-4599-48f3-9a36-ee4e3befc283"
   },
   "BLS|2026-12-17|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -30,7 +30,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "fcd81c8b-30ce-4cf9-bc66-6d2c7c3ed84c"
+    "uid": "4aa1a36f-a89a-4c7a-9925-0b6919cdd264"
   },
   "BLS|2026-12-04|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -41,7 +41,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "059335ed-8a6b-4f28-a7c4-6df368c2eeb2"
+    "uid": "717b6c3b-febf-4984-87b9-542bff4c14dc"
   },
   "FF|USD|12-08-2026|1430|treasury sec bessent speaks": {
     "title": "Treasury Sec Bessent Speaks",
@@ -52,7 +52,7 @@
     "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "cc28021e-a9a3-4999-8c8b-a63ab140f187"
+    "uid": "3e4e6d8e-883e-403d-bfc8-c37810e718b6"
   },
   "FF|USD|12-09-2026|1900|federal funds rate": {
     "title": "Federal Funds Rate",
@@ -63,7 +63,7 @@
     "previous": "4.00%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "95922424-4169-42ab-a571-65b752950734"
+    "uid": "fa2af1bf-640a-4d00-b97c-49a79a239177"
   },
   "FF|USD|12-09-2026|1900|fomc economic projections": {
     "title": "FOMC Economic Projections",
@@ -74,7 +74,7 @@
     "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "180e67a4-87ef-4613-8d89-8e0830c9a44b"
+    "uid": "6da11bdb-7795-4bb8-ad8a-a3e7a3065091"
   },
   "FF|USD|12-10-2026|1330|core cpi mm": {
     "title": "Core CPI m/m",
@@ -85,7 +85,7 @@
     "previous": "0.3%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "1e69591b-277b-497c-bdf6-31592d1eb0ca"
+    "uid": "7bc584c0-2558-4df4-9a5f-8b012d6a35eb"
   },
   "FF|USD|12-11-2026|1900|fomc member waller speaks": {
     "title": "FOMC Member Waller Speaks",
@@ -96,7 +96,7 @@
     "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "89132f8b-0e7e-4811-89f4-46179063b690"
+    "uid": "3c43d5be-49ae-4025-bf7d-35a8bc545133"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -107,7 +107,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "0713d65f-20a6-4463-a24c-1d8e330e6e8f"
+    "uid": "1e63a683-aedf-4700-bd36-123d6d8310cf"
   },
   "BEA|2026-12-23|PCE / Personal Income|12": {
     "title": "PCE / Personal Income",
@@ -118,18 +118,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "fc707071-9b6a-431b-bff4-6d5d7b7b9194"
-  },
-  "ISM|ISM|2026-12-03": {
-    "title": "ISM Services PMI",
-    "impact": "Medium",
-    "dt_utc": "2026-12-03T15:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "ISM",
-    "country": "US",
-    "uid": "2f7af070-5d29-4907-9199-24670c4af9a9"
+    "uid": "1cbecc39-dd86-4de4-81b2-f930179b3268"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -140,7 +129,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "a3c60ca7-1b3d-4394-84f6-7d43e4c1600b"
+    "uid": "c408c70f-8acd-4b23-9df8-9a93d3d54ddf"
   },
   "UOM|Prelim|2026-12-11": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -151,7 +140,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "61db32c9-d4dd-439a-86f4-2f602c208603"
+    "uid": "75fd4c12-adbc-4d50-b740-b5284fa98422"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -162,6 +151,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "f40510df-a135-4df1-b00c-72985a61e8d0"
+    "uid": "aafb5498-cf0f-4d26-813c-0df2a5e331a5"
   }
 }
