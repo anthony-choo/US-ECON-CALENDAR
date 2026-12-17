@@ -8,18 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "9e923510-5506-44d0-b6df-9a52e0f6a7e0"
-  },
-  "BLS|2026-12-10|CPI": {
-    "title": "CPI",
-    "impact": "High",
-    "dt_utc": "2026-12-10T13:30:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "BLS",
-    "country": "US",
-    "uid": "d195670c-2ba2-4151-a2c7-26f730828ebc"
+    "uid": "e1347406-b898-4d44-9486-b6120c8067be"
   },
   "FF|USD|12-15-2026|1330|core ppi mm": {
     "title": "Core PPI m/m",
@@ -30,7 +19,7 @@
     "previous": "0.3%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "e1aa6da6-81d3-4e8b-ba37-2fd9956e26fb"
+    "uid": "9c1f9445-7d22-4807-b742-8fa81e8bfff5"
   },
   "FF|USD|12-16-2026|1330|core retail sales mm": {
     "title": "Core Retail Sales m/m",
@@ -41,7 +30,7 @@
     "previous": "0.6%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "296418fc-9523-4800-99b2-f230182fe007"
+    "uid": "ef2b6c4f-cc06-49fa-a1c9-c7a206cb1cee"
   },
   "FF|USD|12-17-2026|1330|philly fed manufacturing index": {
     "title": "Philly Fed Manufacturing Index",
@@ -52,7 +41,7 @@
     "previous": "6.3",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "62de7836-56a5-4f46-a306-e4634d059b90"
+    "uid": "0f7f14a4-bfa3-44dc-9369-21ee0ee9582c"
   },
   "FF|USD|12-18-2026|1500|revised uom consumer sentiment": {
     "title": "Revised UoM Consumer Sentiment",
@@ -63,18 +52,7 @@
     "previous": "55.7",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "1bc011b4-1af1-451c-b4df-88656b9be6fe"
-  },
-  "FOMC|2026-12-09": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2026-12-09T19:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "9b4e5882-3c8e-4c76-b1e0-2baca8edbecc"
+    "uid": "e3bd5a0a-d0ab-41b3-9a64-754fc187e6d1"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -85,7 +63,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "c9872d17-5d64-466e-896e-8c0d7dbcfa87"
+    "uid": "70eed683-0274-46d6-8026-b1430b0183b9"
   },
   "BEA|2026-12-23|PCE / Personal Income|12": {
     "title": "PCE / Personal Income",
@@ -96,7 +74,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "48bcf7ad-b643-476d-9cf6-6f8f9aa6ecbf"
+    "uid": "4fc05c46-897c-4b4a-b792-37a44e845b89"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -107,7 +85,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "793b6068-d769-467d-93e5-e1a83da3406b"
+    "uid": "e7aa2e10-feff-4849-832f-8ea664174586"
   },
   "UOM|Prelim|2026-12-11": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -118,7 +96,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "8c7e550b-e524-48b7-a26b-b467aec7cf96"
+    "uid": "4205c23e-cf48-4646-afe6-c877b9d8ec8d"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -129,6 +107,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "fb0aab73-ab1d-4cb6-a9f9-c7bed2e55d12"
+    "uid": "0cfe0fab-bc7b-4400-929a-5e56162ae757"
   }
 }
