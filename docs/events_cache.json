@@ -8,7 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e1347406-b898-4d44-9486-b6120c8067be"
+    "uid": "9cbc45bf-ce9d-43f2-b501-4f1872f6ab2f"
   },
   "FF|USD|12-15-2026|1330|core ppi mm": {
     "title": "Core PPI m/m",
@@ -19,7 +19,7 @@
     "previous": "0.3%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "9c1f9445-7d22-4807-b742-8fa81e8bfff5"
+    "uid": "69ff7d81-9e1a-4562-9d4f-07d892f22ea6"
   },
   "FF|USD|12-16-2026|1330|core retail sales mm": {
     "title": "Core Retail Sales m/m",
@@ -30,7 +30,7 @@
     "previous": "0.6%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "ef2b6c4f-cc06-49fa-a1c9-c7a206cb1cee"
+    "uid": "2059feaa-5683-41b4-b3ed-e348c2cbd578"
   },
   "FF|USD|12-17-2026|1330|philly fed manufacturing index": {
     "title": "Philly Fed Manufacturing Index",
@@ -41,7 +41,7 @@
     "previous": "6.3",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "0f7f14a4-bfa3-44dc-9369-21ee0ee9582c"
+    "uid": "37468542-9b46-44f1-98fc-9b9b609f48c8"
   },
   "FF|USD|12-18-2026|1500|revised uom consumer sentiment": {
     "title": "Revised UoM Consumer Sentiment",
@@ -52,7 +52,7 @@
     "previous": "55.7",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "e3bd5a0a-d0ab-41b3-9a64-754fc187e6d1"
+    "uid": "64781ea9-a101-4759-8a5a-6db595500ea0"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -63,7 +63,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "70eed683-0274-46d6-8026-b1430b0183b9"
+    "uid": "3fd91c32-2c7c-4168-a391-0458a7b36135"
   },
   "BEA|2026-12-23|PCE / Personal Income|12": {
     "title": "PCE / Personal Income",
@@ -74,7 +74,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "4fc05c46-897c-4b4a-b792-37a44e845b89"
+    "uid": "860a2d41-54c7-44ee-9ade-5d3200379367"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -85,7 +85,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "e7aa2e10-feff-4849-832f-8ea664174586"
+    "uid": "6da3232f-c94f-49db-87e8-164cd955f0be"
   },
   "UOM|Prelim|2026-12-11": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -96,7 +96,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "4205c23e-cf48-4646-afe6-c877b9d8ec8d"
+    "uid": "c2559ac8-0dda-42ee-b43b-d66a6a85db32"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -107,6 +107,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "0cfe0fab-bc7b-4400-929a-5e56162ae757"
+    "uid": "1ce55d17-6915-402d-a5a4-c0e8e74becd1"
   }
 }
