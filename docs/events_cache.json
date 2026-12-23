@@ -8,7 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "3a49f08a-be9f-42e0-9a15-9bfd1dc9f341"
+    "uid": "74475348-4e77-4b24-92d3-d2e4bb5199e8"
   },
   "FF|USD|12-22-2026|1500|cb consumer confidence": {
     "title": "CB Consumer Confidence",
@@ -19,7 +19,7 @@
     "previous": "103.3",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "f8f5f7e5-408e-417d-a495-2ba92910b7ea"
+    "uid": "833e290f-d57e-44c4-8ad6-b6d5d43fac57"
   },
   "FF|USD|12-23-2026|1330|core pce price index mm": {
     "title": "Core PCE Price Index m/m",
@@ -30,7 +30,7 @@
     "previous": "0.3%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "94d8fabc-4693-4623-8d0a-b858e2a0fb3f"
+    "uid": "d7587e08-f44d-491a-a031-c5b526381bc0"
   },
   "FF|USD|12-23-2026|1330|final gdp qq": {
     "title": "Final GDP q/q",
@@ -41,7 +41,7 @@
     "previous": "4.3%",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "f7461644-20ec-4970-8132-befdb6502f6c"
+    "uid": "b2be3b24-6847-4531-9a8d-dc5b9ac22e4b"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -52,7 +52,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "cab3066e-5ea5-4c58-8783-df6a04f06b2a"
+    "uid": "e642f3ad-9684-4351-9358-9459b8036191"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -63,7 +63,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "3b738293-e10d-4d12-8b4f-b1da024a6b2f"
+    "uid": "69383b2a-7cf8-4d6e-8180-1d8e58bf9cc2"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -74,6 +74,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "bc299a11-987c-405d-a251-44f0557e793b"
+    "uid": "d1c1c013-7404-44fe-8ad4-b5e8c1303a1e"
   }
 }
