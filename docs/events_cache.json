@@ -1,36 +1,14 @@
 {
-  "FF|USD|12-22-2026|1500|cb consumer confidence": {
-    "title": "CB Consumer Confidence",
-    "impact": "Medium",
-    "dt_utc": "2026-12-22T20:00:00+00:00",
-    "all_day": false,
-    "forecast": "101.6",
-    "previous": "103.3",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "618258d0-1525-4a62-9ba5-8d5fdcc43b98"
-  },
-  "FF|USD|12-23-2026|1330|core pce price index mm": {
-    "title": "Core PCE Price Index m/m",
+  "FF|USD|12-30-2026|1900|fomc meeting minutes": {
+    "title": "FOMC Meeting Minutes",
     "impact": "High",
-    "dt_utc": "2026-12-23T18:30:00+00:00",
+    "dt_utc": "2026-12-31T00:00:00+00:00",
     "all_day": false,
-    "forecast": "0.2%",
-    "previous": "0.3%",
+    "forecast": "",
+    "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "e749028c-995c-42f0-958f-4c76b1c0989c"
-  },
-  "FF|USD|12-23-2026|1330|final gdp qq": {
-    "title": "Final GDP q/q",
-    "impact": "High",
-    "dt_utc": "2026-12-23T18:30:00+00:00",
-    "all_day": false,
-    "forecast": "4.3%",
-    "previous": "4.3%",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "6756f956-5e91-464f-9f96-3d1a785a3f2f"
+    "uid": "85e8d78c-4bd8-4898-9c7f-dec44f6d033a"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -41,7 +19,18 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "e08ca841-6369-4700-8052-3c5bfd019e42"
+    "uid": "dd5be606-75c3-481c-8fb6-7dbd5093ef5c"
+  },
+  "BEA|2026-12-23|PCE / Personal Income|12": {
+    "title": "PCE / Personal Income",
+    "impact": "High",
+    "dt_utc": "2026-12-23T13:30:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "BEA",
+    "country": "US",
+    "uid": "72ee375c-7b8d-45ab-b38a-abac6408d006"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -52,7 +41,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "2ff63f47-0d10-480e-80f6-cde6cc17eccd"
+    "uid": "0164dbc3-f2c2-4542-b8ad-8b06cc07246a"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -63,6 +52,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "76742084-c0d5-4c63-a0fe-8786c151cafa"
+    "uid": "6581c085-968f-4678-bfda-c9e2db34dbae"
   }
 }
