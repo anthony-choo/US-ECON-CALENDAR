@@ -1,4 +1,15 @@
 {
+  "FF|USD|12-28-2026|1430|president trump speaks": {
+    "title": "President Trump Speaks",
+    "impact": "Medium",
+    "dt_utc": "2026-12-28T19:30:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "efa1cb8d-2ca2-4f86-958d-df3030a4bdf4"
+  },
   "FF|USD|12-30-2026|1900|fomc meeting minutes": {
     "title": "FOMC Meeting Minutes",
     "impact": "High",
@@ -8,7 +19,7 @@
     "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "85e8d78c-4bd8-4898-9c7f-dec44f6d033a"
+    "uid": "cf884a28-254e-4322-a01e-731b9ddd4577"
   },
   "BEA|2026-12-22|GDP (3rd Est.)|12": {
     "title": "GDP (3rd Est.)",
@@ -19,7 +30,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "dd5be606-75c3-481c-8fb6-7dbd5093ef5c"
+    "uid": "e6966ba0-93e1-4c92-b4c3-5b026cf4471a"
   },
   "BEA|2026-12-23|PCE / Personal Income|12": {
     "title": "PCE / Personal Income",
@@ -30,7 +41,7 @@
     "previous": "",
     "source": "BEA",
     "country": "US",
-    "uid": "72ee375c-7b8d-45ab-b38a-abac6408d006"
+    "uid": "7d936aa2-a5b1-422c-9beb-5b9630c13b65"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -41,7 +52,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "0164dbc3-f2c2-4542-b8ad-8b06cc07246a"
+    "uid": "fc2853bb-9378-44be-8e51-22e055a750cb"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -52,6 +63,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "6581c085-968f-4678-bfda-c9e2db34dbae"
+    "uid": "6a9b694b-736c-4036-94a4-58311f446a41"
   }
 }
