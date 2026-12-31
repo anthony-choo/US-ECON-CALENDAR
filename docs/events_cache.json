@@ -8,7 +8,7 @@
     "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "99ff4308-7832-42bb-8b33-cd86209bf2f1"
+    "uid": "ece908eb-463b-4e85-99eb-ee87136b6604"
   },
   "FF|USD|12-30-2026|1900|fomc meeting minutes": {
     "title": "FOMC Meeting Minutes",
@@ -19,7 +19,7 @@
     "previous": "",
     "source": "ForexFactory",
     "country": "US",
-    "uid": "a20dcf42-ef21-4818-8252-b2bf4a403599"
+    "uid": "da05a8f4-c351-4e9d-949f-dac629fa9b99"
   },
   "CB|2026-12-29": {
     "title": "Consumer Confidence (CB)",
@@ -30,7 +30,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "0d8d4cca-5cbf-40ae-8c47-ee356955dcad"
+    "uid": "db2cf3b5-bb7b-4137-a303-cc6e06b2576a"
   },
   "UOM|Final|2026-12-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -41,6 +41,6 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "bbf4a78d-f0af-465d-8f15-4b5efc082c07"
+    "uid": "22b4a2cc-87e5-4e37-b5d9-f168d65c4275"
   }
 }
