@@ -1,125 +1,4 @@
 {
-  "FF|USD|12-28-2026|1430|president trump speaks": {
-    "title": "President Trump Speaks",
-    "impact": "Medium",
-    "dt_utc": "2026-12-28T19:30:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "d165db9d-6b32-4978-92c5-fef0492a7777"
-  },
-  "FF|USD|12-30-2026|1900|fomc meeting minutes": {
-    "title": "FOMC Meeting Minutes",
-    "impact": "High",
-    "dt_utc": "2026-12-31T00:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "ForexFactory",
-    "country": "US",
-    "uid": "118d0b33-bb8f-4d48-8e69-ff2927bcd45a"
-  },
-  "FOMC|2027-01-28": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-01-28T19:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "44cda12f-9bf2-4777-9e66-45f889546892"
-  },
-  "FOMC|2027-03-18": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-03-18T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "ea7148b4-7abb-4815-8dde-2a229dea8df2"
-  },
-  "FOMC|2027-04-29": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-04-29T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "9f3c4f50-371f-4fd7-9fd4-da313621f4d7"
-  },
-  "FOMC|2027-06-17": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-06-17T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "653f7b76-1885-4c40-9488-026cebde68e7"
-  },
-  "FOMC|2027-07-29": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-07-29T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "607e9640-f77e-4ff3-ad55-8465308c164c"
-  },
-  "FOMC|2027-09-16": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-09-16T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "844a237a-358f-4c2b-b651-a2c6b21998f0"
-  },
-  "FOMC|2027-10-28": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-10-28T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "09498b69-d06f-48c8-b58c-5e6f0bad5714"
-  },
-  "FOMC|2027-12-09": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-12-09T19:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "97189ae2-793b-43d1-bc09-315621e91b75"
-  },
-  "FOMC|2027-05-07": {
-    "title": "\ud83c\udfdb FOMC Rate Decision",
-    "impact": "High",
-    "dt_utc": "2027-05-07T18:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Federal Reserve",
-    "country": "US",
-    "uid": "63e9e89a-1092-4345-8f7c-142503509d83"
-  },
   "BLS|2027-01-05|JOLTS": {
     "title": "JOLTS",
     "impact": "Medium",
@@ -129,7 +8,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "f6e5d5de-2e7b-4033-aca6-25636b0c9dcb"
+    "uid": "52db3030-2c6a-4532-8d33-c9646db26a73"
   },
   "BLS|2027-01-08|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -140,7 +19,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "de68245f-8070-486b-85a0-9ddce4bcc889"
+    "uid": "ec4d4d25-526a-4ad8-8560-5fd46add2c47"
   },
   "BLS|2027-01-13|CPI": {
     "title": "CPI",
@@ -151,7 +30,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "f3c4f376-a88a-4d9b-a8d2-7e45fb3ab0dd"
+    "uid": "11a0fa96-c9b6-4583-9e37-b5686906ff3a"
   },
   "BLS|2027-01-14|PPI": {
     "title": "PPI",
@@ -162,7 +41,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "5e8ff9b8-74e3-4bbd-868f-58ee28559650"
+    "uid": "f38a5286-5af2-4571-9f6e-ce500ae6978c"
   },
   "BLS|2027-01-15|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -173,7 +52,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "0036c356-b330-44d2-b21b-174cc771bc81"
+    "uid": "2218e7e2-2c41-4e03-953b-e734bfc2fb43"
   },
   "BLS|2027-02-02|JOLTS": {
     "title": "JOLTS",
@@ -184,7 +63,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "f5af490f-8e60-438b-8808-e00ad4b587ae"
+    "uid": "72adcf33-df51-4e97-ac1a-cd76c09d0fe8"
   },
   "BLS|2027-02-04|Productivity": {
     "title": "Productivity",
@@ -195,7 +74,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "1c26b128-2949-4f38-ae38-f705a3cd0995"
+    "uid": "9db416e9-08ec-43fd-9a5c-4e719aa17320"
   },
   "BLS|2027-02-05|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -206,7 +85,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e6b7d72e-9593-4313-a52d-1faabad85aff"
+    "uid": "6b2182a5-291e-4ae8-ab6d-5dd90c581111"
   },
   "BLS|2027-02-11|CPI": {
     "title": "CPI",
@@ -217,7 +96,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "700aefac-393b-49ed-9df3-bc59b6f5c3c6"
+    "uid": "b5155c87-bf18-45bb-bb72-2f9d1142f9d3"
   },
   "BLS|2027-02-12|PPI": {
     "title": "PPI",
@@ -228,7 +107,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "9cac1750-4c7e-4c74-933e-0e6dbeff1ee9"
+    "uid": "acb31b38-99e6-4173-b3b8-21c9197264c5"
   },
   "BLS|2027-02-17|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -239,7 +118,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "2d2eb3e8-a8e1-4a01-ae26-c04d304e7479"
+    "uid": "a2df246c-6c71-483a-ba31-aee67db72269"
   },
   "BLS|2027-03-04|Productivity": {
     "title": "Productivity",
@@ -250,7 +129,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "9d7d1071-ce0e-4dcd-8630-d3ad09374e26"
+    "uid": "48d68553-df6a-492f-a876-a8df77ea9cde"
   },
   "BLS|2027-03-05|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -261,7 +140,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "5b9e6a64-5d1d-4462-8f54-a977a781756a"
+    "uid": "207b14b3-ba72-4177-90de-b972431a8bb9"
   },
   "BLS|2027-03-09|JOLTS": {
     "title": "JOLTS",
@@ -272,7 +151,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "08f0973a-34e6-4060-8a2d-0f68d83fd709"
+    "uid": "81755af6-ffa2-42b2-b140-bee72684adee"
   },
   "BLS|2027-03-10|CPI": {
     "title": "CPI",
@@ -283,7 +162,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "7b25c9f4-237f-438d-8767-3b4874736270"
+    "uid": "7c86d620-0f39-4d12-9d9d-82ee86dc204a"
   },
   "BLS|2027-03-12|PPI": {
     "title": "PPI",
@@ -294,7 +173,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "72813bbe-2027-4d02-8e37-5fa7468190e6"
+    "uid": "ab487c6f-58c0-480c-b1f3-3022eb330f70"
   },
   "BLS|2027-03-17|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -305,7 +184,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "74da3285-1924-46af-9f08-51ec80e81e33"
+    "uid": "2f3dde03-1969-4dbe-9f8c-9a62bfcb54d1"
   },
   "BLS|2027-03-30|JOLTS": {
     "title": "JOLTS",
@@ -316,7 +195,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "08620b81-304a-4544-914b-8386bd14fbb4"
+    "uid": "8b5b49a5-181f-4ef6-aaaa-f7e22e1ca54b"
   },
   "BLS|2027-04-02|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -327,7 +206,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "ed8803c6-1123-4743-9ffb-54505ba0331e"
+    "uid": "f0d1cb8c-1910-4ec1-a935-39eed570e22d"
   },
   "BLS|2027-04-06|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -338,7 +217,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "94ffec44-efb4-4c47-9845-b210df33292f"
+    "uid": "811c572c-6bfa-4e6b-92f6-b1eb3a69df74"
   },
   "BLS|2027-04-13|CPI": {
     "title": "CPI",
@@ -349,7 +228,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "ed9dbfc7-a484-466d-b7b2-29ccf9503ff5"
+    "uid": "34a57e79-5d00-4ecc-871e-4ba90a49864c"
   },
   "BLS|2027-04-14|PPI": {
     "title": "PPI",
@@ -360,7 +239,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "7247e343-ce10-46bb-884f-5d8cc51eb1cb"
+    "uid": "6a26ba77-9525-4acf-b210-3493b6528b17"
   },
   "BLS|2027-04-16|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -371,7 +250,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "d9eac528-cb7d-4bba-b851-16953df877fb"
+    "uid": "a6d2eae2-3ba5-4268-8b2e-6d9c451c3d0d"
   },
   "BLS|2027-05-04|JOLTS": {
     "title": "JOLTS",
@@ -382,7 +261,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "def44f1f-fd00-443f-be68-6a728789ee21"
+    "uid": "92b4f8ff-2ed2-4025-8e47-07618973c5df"
   },
   "BLS|2027-05-06|Productivity": {
     "title": "Productivity",
@@ -393,7 +272,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "fb2e9b87-b5f8-4cda-b0ca-1ee589af5828"
+    "uid": "9c3c7a61-51f4-4f42-a41f-b63a85e43a22"
   },
   "BLS|2027-05-07|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -404,7 +283,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "37859742-7e78-4240-a77c-0752eae37f46"
+    "uid": "a2e6899a-b05d-479c-93bf-1f9793b086b3"
   },
   "BLS|2027-05-12|CPI": {
     "title": "CPI",
@@ -415,7 +294,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "b0ac93a3-48b3-404b-8163-3ab062332d85"
+    "uid": "189916ba-47a2-4ebc-a273-3bbeab890fa2"
   },
   "BLS|2027-05-13|PPI": {
     "title": "PPI",
@@ -426,7 +305,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "381a5e53-09ba-48fb-88e7-1e95709dcbd0"
+    "uid": "d21b1c5e-5a92-415c-b7c7-857e78f53d79"
   },
   "BLS|2027-05-14|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -437,7 +316,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "4ba65e38-de32-439e-abc8-9596844130fd"
+    "uid": "282bc196-5983-4c53-966f-d146e1620f46"
   },
   "BLS|2027-06-02|JOLTS": {
     "title": "JOLTS",
@@ -448,7 +327,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "ae0dfaba-de1b-49c8-928b-f25b91dae76e"
+    "uid": "2f5c44cf-53a1-4069-b004-6dc752770aeb"
   },
   "BLS|2027-06-03|Productivity": {
     "title": "Productivity",
@@ -459,7 +338,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "3fcddda9-66fe-48eb-8a47-e10f3394eaee"
+    "uid": "e7898f65-ae18-42ae-934f-c1826696e3a1"
   },
   "BLS|2027-06-04|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -470,7 +349,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "0cee02c2-1422-41c0-97f9-b7dee53e774d"
+    "uid": "a1876f9f-347c-4e27-bbc5-2624070c5f8a"
   },
   "BLS|2027-06-10|CPI": {
     "title": "CPI",
@@ -481,7 +360,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "456f3e61-2a48-46b3-aed3-b68b5b6af50b"
+    "uid": "1e8921ba-9869-4a0b-a604-f81b10b6b24a"
   },
   "BLS|2027-06-11|PPI": {
     "title": "PPI",
@@ -492,7 +371,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "971a54e1-928a-43c7-a3b7-cf6fab4b3253"
+    "uid": "24a4263e-8278-4b33-8bf1-2248aa937808"
   },
   "BLS|2027-06-16|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -503,7 +382,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "66330457-2c3f-4ba1-88d3-7d541cff6c2e"
+    "uid": "8674c8ea-b2ac-4260-a0bd-b73c063f128f"
   },
   "BLS|2027-06-29|JOLTS": {
     "title": "JOLTS",
@@ -514,7 +393,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "1beacc52-ff1d-4fda-8e7d-8747bfd805b0"
+    "uid": "34bac871-4891-4ba1-a93c-7de7278ffb89"
   },
   "BLS|2027-07-02|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -525,7 +404,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e5645d2f-aa75-4e87-9e90-52fc0e24c67d"
+    "uid": "4b4217e1-9960-4a3d-a1d9-9520c5b7d767"
   },
   "BLS|2027-07-14|CPI": {
     "title": "CPI",
@@ -536,7 +415,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "74986202-edcf-44a1-a1de-bba7b21a088f"
+    "uid": "6e9cdf16-f65a-497b-99c0-0675889c74fc"
   },
   "BLS|2027-07-15|PPI": {
     "title": "PPI",
@@ -547,7 +426,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "298f53ee-f363-43f2-b5ed-f58dc8a7fcf4"
+    "uid": "b2709355-f8c9-49c6-8935-e9d61e192337"
   },
   "BLS|2027-07-16|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -558,7 +437,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "1ee425b9-648b-4cab-a505-685a19106527"
+    "uid": "15c22ee5-0fde-42c9-afe7-0619de6611c6"
   },
   "BLS|2027-08-03|JOLTS": {
     "title": "JOLTS",
@@ -569,7 +448,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "19f6fdca-fabf-403a-9445-6618a731f3e2"
+    "uid": "875b44fb-9739-454c-804b-0ad58b7b55b1"
   },
   "BLS|2027-08-05|Productivity": {
     "title": "Productivity",
@@ -580,7 +459,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "403d5200-1ed8-4fd4-af9f-86aea28a3bd5"
+    "uid": "318796a3-77f5-4862-b1d6-85cf3246360c"
   },
   "BLS|2027-08-06|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -591,7 +470,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "65457d4e-1adf-4e18-9dfb-c0f8afdec353"
+    "uid": "b240050b-798b-4131-ad3c-156468627493"
   },
   "BLS|2027-08-10|PPI": {
     "title": "PPI",
@@ -602,7 +481,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "3f31c4d0-cbf3-4771-be9e-f6d20908f4d7"
+    "uid": "76b41eef-bd46-4303-8e65-aa3117809f9e"
   },
   "BLS|2027-08-11|CPI": {
     "title": "CPI",
@@ -613,7 +492,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e7b24854-bbc9-45cd-ac74-8e92da7fd040"
+    "uid": "e544903d-a024-4bc9-ad47-ab4285c8b6cf"
   },
   "BLS|2027-08-13|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -624,7 +503,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "37082f7a-909b-43e7-99e5-6e085d9545e8"
+    "uid": "7767f4f7-2857-46fe-9139-f6b7630ce8b3"
   },
   "BLS|2027-08-31|JOLTS": {
     "title": "JOLTS",
@@ -635,7 +514,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "12f59c2f-9a37-465b-8866-0254de7f1605"
+    "uid": "29a3271f-957e-4ebd-87ab-58ac0a42c48a"
   },
   "BLS|2027-09-02|Productivity": {
     "title": "Productivity",
@@ -646,7 +525,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e47b663b-e91a-4efb-9beb-80b33d089d44"
+    "uid": "d8e6a375-18cf-4e86-873f-6ef134734f60"
   },
   "BLS|2027-09-03|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -657,7 +536,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "d09d8291-2d2a-4c5f-9734-e262c0fceef3"
+    "uid": "e8265974-8f32-4d12-9b95-f88b7e1dbd4c"
   },
   "BLS|2027-09-10|PPI": {
     "title": "PPI",
@@ -668,7 +547,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "127a8420-51fd-4515-9263-2c8c9274e5a7"
+    "uid": "4113e0ab-970e-4171-9fbc-4055fe10ff56"
   },
   "BLS|2027-09-14|CPI": {
     "title": "CPI",
@@ -679,7 +558,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "b57be108-a7c4-42e6-9fe1-fea57e52ec39"
+    "uid": "333a5a0a-d67c-4951-a75f-1eefa728ea5a"
   },
   "BLS|2027-09-17|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -690,7 +569,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "ee6e8253-a49d-444e-92a4-e2f09c29ad98"
+    "uid": "f057e9be-ac0f-4874-9899-80f9099a3dc6"
   },
   "BLS|2027-10-05|JOLTS": {
     "title": "JOLTS",
@@ -701,7 +580,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "b76ac321-8d2d-44d5-879e-2f1d53ac6075"
+    "uid": "6b53836a-6819-49db-8885-6e431decec7a"
   },
   "BLS|2027-10-08|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -712,7 +591,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "4bdb3080-de30-45d6-a784-8ecaabb77f85"
+    "uid": "a454bcef-acd8-4db9-b866-26a00d9bb9d2"
   },
   "BLS|2027-10-14|CPI": {
     "title": "CPI",
@@ -723,7 +602,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "08a6cee8-0e1e-4160-86c6-f598a2523df3"
+    "uid": "0880001b-8117-4428-8894-baf02f2e6c2c"
   },
   "BLS|2027-10-15|PPI": {
     "title": "PPI",
@@ -734,7 +613,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "6f6569c5-45ea-4fa3-80d5-0ef4b148c21a"
+    "uid": "6d20f85f-0e6a-4ae0-ba89-20e8c5cf010c"
   },
   "BLS|2027-10-19|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -745,7 +624,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "5954dd9e-b545-4d7c-8553-a0cbb6389477"
+    "uid": "62d2e3da-66b4-4d0c-8235-a576a728edbb"
   },
   "BLS|2027-11-02|JOLTS": {
     "title": "JOLTS",
@@ -756,7 +635,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "b446db30-08ee-458e-88f0-71b3001b0137"
+    "uid": "9e048293-2ca2-446c-a58a-f728b25369f6"
   },
   "BLS|2027-11-04|Productivity": {
     "title": "Productivity",
@@ -767,7 +646,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "56e02514-8c2e-4561-833c-27e7e7d79849"
+    "uid": "30a1c314-ebc9-4afe-ab10-07c0fd25f84f"
   },
   "BLS|2027-11-05|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -778,7 +657,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "88b09fa9-6f96-40df-9f9c-314d5d6cab52"
+    "uid": "b9b5a8a8-b4ec-419c-9941-901c5426b5d1"
   },
   "BLS|2027-11-10|CPI": {
     "title": "CPI",
@@ -789,7 +668,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "d523015e-e958-4b68-9b4a-32b2e94dc412"
+    "uid": "d23634dc-f151-4214-9428-948e421e4b51"
   },
   "BLS|2027-11-12|PPI": {
     "title": "PPI",
@@ -800,7 +679,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "a36924dc-9b29-4201-af34-24c152e6a6df"
+    "uid": "9d6eadf6-71bf-4a86-8508-8375a4d1388a"
   },
   "BLS|2027-11-16|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -811,7 +690,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "a0a89486-3d04-4ded-9c8d-46b00315412c"
+    "uid": "bd7ebd2e-ad17-41d8-999d-6fbf45362efc"
   },
   "BLS|2027-12-01|JOLTS": {
     "title": "JOLTS",
@@ -822,7 +701,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "d0be1db3-dc8c-4fdf-a9f7-e5abcd067770"
+    "uid": "45160b4f-857a-4ac4-8f00-da6c7fe729e6"
   },
   "BLS|2027-12-03|Non-Farm Payrolls": {
     "title": "Non-Farm Payrolls",
@@ -833,7 +712,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "72a6f1ce-a5b2-4cd3-a27d-c73bc844fcfc"
+    "uid": "5dde8926-4b00-4ec0-b650-cade788a86fa"
   },
   "BLS|2027-12-07|Productivity": {
     "title": "Productivity",
@@ -844,7 +723,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "6460c8b2-4c02-4d30-ae45-f7517c2f752c"
+    "uid": "ff00017e-5d0a-4a50-a032-89147af71fe1"
   },
   "BLS|2027-12-10|CPI": {
     "title": "CPI",
@@ -855,7 +734,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "e09f6496-3cb6-4f84-8401-78fe11ae415e"
+    "uid": "166afa62-6c1c-45b5-b590-2cf0e1935674"
   },
   "BLS|2027-12-15|PPI": {
     "title": "PPI",
@@ -866,7 +745,7 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "2de12520-5131-494d-8397-5ec95756fb9b"
+    "uid": "989c37c5-28a5-40bf-a4af-4e86e023ad99"
   },
   "BLS|2027-12-16|Import/Export Prices": {
     "title": "Import/Export Prices",
@@ -877,7 +756,139 @@
     "previous": "",
     "source": "BLS",
     "country": "US",
-    "uid": "4dc0f61a-9f83-4a9f-bdbb-598c1c40441e"
+    "uid": "001fd8b4-cfb4-40e6-ac94-50e73e02f875"
+  },
+  "FF|USD|12-28-2026|1430|president trump speaks": {
+    "title": "President Trump Speaks",
+    "impact": "Medium",
+    "dt_utc": "2026-12-28T19:30:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "964b5cf6-c9f0-4301-a2f5-706b68d45fd7"
+  },
+  "FF|USD|12-30-2026|1900|fomc meeting minutes": {
+    "title": "FOMC Meeting Minutes",
+    "impact": "High",
+    "dt_utc": "2026-12-31T00:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "f11c53dc-a284-40bb-be88-343aaf3bbd99"
+  },
+  "FF|USD|01-02-2027|1400|president trump speaks": {
+    "title": "President Trump Speaks",
+    "impact": "Medium",
+    "dt_utc": "2027-01-02T19:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "ForexFactory",
+    "country": "US",
+    "uid": "2d1bb93b-1012-4a3e-89d8-ce896eca6a79"
+  },
+  "FOMC|2027-01-28": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-01-28T19:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "905ec692-99c0-423f-8396-ec3f1d9d463e"
+  },
+  "FOMC|2027-03-18": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-03-18T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "53cbade0-bf17-483f-bfa5-712b0aff087d"
+  },
+  "FOMC|2027-04-29": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-04-29T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "86a6f284-f991-4831-8888-b7486882492a"
+  },
+  "FOMC|2027-06-17": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-06-17T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "2dcd3eda-0a23-4bc4-b3cf-8160a79e2333"
+  },
+  "FOMC|2027-07-29": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-07-29T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "1a025904-3e7a-4ee6-acda-291a10ad9965"
+  },
+  "FOMC|2027-09-16": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-09-16T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "6b5702c8-0e24-4353-bc75-6b477e5835c1"
+  },
+  "FOMC|2027-10-28": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-10-28T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "c9a10181-eb78-41b2-ae7c-c9a1fe607e44"
+  },
+  "FOMC|2027-12-09": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-12-09T19:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "3ee094d1-6834-42cb-b72e-8cfa5e7a11c7"
+  },
+  "FOMC|2027-05-07": {
+    "title": "\ud83c\udfdb FOMC Rate Decision",
+    "impact": "High",
+    "dt_utc": "2027-05-07T18:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Federal Reserve",
+    "country": "US",
+    "uid": "bc207b1f-7cf6-4ca0-a88a-98e1adc4e4f7"
   },
   "ISM|ISM|2027-01-04": {
     "title": "ISM Manufacturing PMI",
@@ -888,7 +899,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "a1f438df-b12e-4ce9-b0d7-ff7244bb8a16"
+    "uid": "7b730f4b-5481-4f70-93c7-3983db8a7bd8"
   },
   "ISM|ISM|2027-01-06": {
     "title": "ISM Services PMI",
@@ -899,7 +910,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "30d12129-07fc-4a48-994d-0ee1b0491830"
+    "uid": "72774242-5532-490e-b1bc-2d5213cd15e0"
   },
   "ISM|ISM|2027-02-01": {
     "title": "ISM Manufacturing PMI",
@@ -910,7 +921,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "638e42ea-416c-4491-b78b-ab7a38f358e0"
+    "uid": "ab000166-77c4-4398-b70d-ba5c911c821a"
   },
   "ISM|ISM|2027-02-03": {
     "title": "ISM Services PMI",
@@ -921,7 +932,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "482d093e-4636-43e1-869a-6beb6fc14362"
+    "uid": "fe7063fe-5311-468f-aecb-7551f05f5d99"
   },
   "ISM|ISM|2027-03-01": {
     "title": "ISM Manufacturing PMI",
@@ -932,7 +943,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "484652bc-b80c-4dfb-842e-278f42e9fdc8"
+    "uid": "582d504f-849a-4724-ae23-cbfc4fca7ada"
   },
   "ISM|ISM|2027-03-03": {
     "title": "ISM Services PMI",
@@ -943,7 +954,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "730a4660-081b-4255-bc22-0dd055f0af1b"
+    "uid": "89fbc88f-adab-43e1-8fb0-867611a17d38"
   },
   "ISM|ISM|2027-04-01": {
     "title": "ISM Manufacturing PMI",
@@ -954,7 +965,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "a224754b-6a2a-409c-96f7-9cbf9924c3e7"
+    "uid": "ed2a1b1f-6c1a-4a55-8e88-39a0ab569394"
   },
   "ISM|ISM|2027-04-05": {
     "title": "ISM Services PMI",
@@ -965,7 +976,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "ec6ae251-a76e-4751-9b15-3a888a4c1944"
+    "uid": "8b9cf955-73f2-4f87-886e-8aca17f5e3b7"
   },
   "ISM|ISM|2027-05-03": {
     "title": "ISM Manufacturing PMI",
@@ -976,7 +987,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "f01cdb31-7f72-47e0-b421-1f3552a34287"
+    "uid": "dc2489e0-905a-4ca2-b6e7-af57d2c8d890"
   },
   "ISM|ISM|2027-05-05": {
     "title": "ISM Services PMI",
@@ -987,7 +998,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "bf14ed3e-a3f3-4eee-8c7c-f2fd9dfb7a88"
+    "uid": "bb6b8644-4242-42f2-a49c-c4bd1f1525d5"
   },
   "ISM|ISM|2027-06-01": {
     "title": "ISM Manufacturing PMI",
@@ -998,7 +1009,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "10ac547c-fcf4-42ad-9bcb-ad500d042c63"
+    "uid": "00fce26a-3512-4338-8c9d-9180bc728ea5"
   },
   "ISM|ISM|2027-06-03": {
     "title": "ISM Services PMI",
@@ -1009,7 +1020,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "062926b2-3a18-4fb6-9afc-ac66ac41773f"
+    "uid": "49e226e3-e8e0-4fbd-adb1-ce9035671127"
   },
   "ISM|ISM|2027-07-01": {
     "title": "ISM Manufacturing PMI",
@@ -1020,7 +1031,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "67cd39b2-6804-4e3d-acfb-85f5ebf24f49"
+    "uid": "63934ad1-912f-47c6-bd9f-b5f1025eee5f"
   },
   "ISM|ISM|2027-07-06": {
     "title": "ISM Services PMI",
@@ -1031,7 +1042,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "9d44bcf6-9571-44b2-b31f-05596fac2ca5"
+    "uid": "9171f0e2-fd6b-4d06-a787-d43a116ac65f"
   },
   "ISM|ISM|2027-08-02": {
     "title": "ISM Manufacturing PMI",
@@ -1042,7 +1053,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "3f056f27-fe2d-471e-b5dc-4c75886091a6"
+    "uid": "345990c9-0275-4271-903f-21ecb9b455ea"
   },
   "ISM|ISM|2027-08-04": {
     "title": "ISM Services PMI",
@@ -1053,7 +1064,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "511492e4-f4b6-42e1-ba1a-f42316db476c"
+    "uid": "555b1b70-2372-46ac-8ca5-72f9350b4648"
   },
   "ISM|ISM|2027-09-01": {
     "title": "ISM Manufacturing PMI",
@@ -1064,7 +1075,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "e17e1da4-c5a4-45f0-9567-e7ee04138e6b"
+    "uid": "0cd4e5fa-d104-4f7f-aa04-b759cb58a293"
   },
   "ISM|ISM|2027-09-03": {
     "title": "ISM Services PMI",
@@ -1075,7 +1086,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "c828b3f9-4aaa-4df1-ba0b-e42e7cba2eba"
+    "uid": "607de06f-06d2-4665-b6c0-fda8b61dffd2"
   },
   "ISM|ISM|2027-10-01": {
     "title": "ISM Manufacturing PMI",
@@ -1086,7 +1097,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "f07860ae-98a6-4b2f-a07c-740eab5e363c"
+    "uid": "ae41a448-aece-4e04-ae58-efc8a24cd616"
   },
   "ISM|ISM|2027-10-05": {
     "title": "ISM Services PMI",
@@ -1097,7 +1108,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "e1f83fef-aedc-4ffd-87f1-7b35e3f14f4e"
+    "uid": "b2370aba-48cf-4028-88dc-2f40b6c6663e"
   },
   "ISM|ISM|2027-11-01": {
     "title": "ISM Manufacturing PMI",
@@ -1108,7 +1119,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "54579c93-10dc-4959-ba8e-22af30696835"
+    "uid": "9658039e-dfce-41d3-9a52-a39dffd4ef70"
   },
   "ISM|ISM|2027-11-03": {
     "title": "ISM Services PMI",
@@ -1119,7 +1130,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "d9740900-2f06-418c-a0a1-55a4517cfe9b"
+    "uid": "c8618ee5-50ea-41f2-9c65-ce9acb9da649"
   },
   "ISM|ISM|2027-12-01": {
     "title": "ISM Manufacturing PMI",
@@ -1130,7 +1141,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "09a6d439-53f7-4df9-b67f-080beb291176"
+    "uid": "cda09b27-ce83-4301-8b84-f2dfcb702058"
   },
   "ISM|ISM|2027-12-03": {
     "title": "ISM Services PMI",
@@ -1141,7 +1152,7 @@
     "previous": "",
     "source": "ISM",
     "country": "US",
-    "uid": "f6585f75-960a-436c-8e25-ecdf49693d9b"
+    "uid": "631e1ac7-4d2f-42b7-ac3c-12ce9f65bae0"
   },
   "CB|2027-01-26": {
     "title": "Consumer Confidence (CB)",
@@ -1152,7 +1163,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "c55ec098-98aa-4d4f-a6b3-a186f6bca441"
+    "uid": "2f0d99e2-7f40-4c7e-a723-27373bed4783"
   },
   "CB|2027-02-23": {
     "title": "Consumer Confidence (CB)",
@@ -1163,7 +1174,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "f45c6906-1529-4e54-b41f-1d56a18ae0ac"
+    "uid": "9d1b78aa-6a52-4c31-a0d3-69523e4cefde"
   },
   "CB|2027-03-30": {
     "title": "Consumer Confidence (CB)",
@@ -1174,7 +1185,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "cc8d64d3-c8f8-4760-aded-91a0f3b1e08d"
+    "uid": "fd99c07d-fc78-4f3e-abc1-80f222462de5"
   },
   "CB|2027-04-27": {
     "title": "Consumer Confidence (CB)",
@@ -1185,7 +1196,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "cbc8270f-a58a-48c2-b10c-91d9cb133e05"
+    "uid": "dc560db4-82e8-42ca-8037-b9d161c031a2"
   },
   "CB|2027-05-25": {
     "title": "Consumer Confidence (CB)",
@@ -1196,7 +1207,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "cdbc0654-2849-419f-9c98-63ed5f82c732"
+    "uid": "2e9c8631-72ec-4697-9ca6-b0970e30830f"
   },
   "CB|2027-06-29": {
     "title": "Consumer Confidence (CB)",
@@ -1207,7 +1218,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "047731c1-a5fb-4bb5-b060-7fac66ba8018"
+    "uid": "7a0cde3e-9289-4924-bea2-fff544b0035b"
   },
   "CB|2027-07-27": {
     "title": "Consumer Confidence (CB)",
@@ -1218,7 +1229,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "78ebdbc6-6a59-451e-8165-c9846da65754"
+    "uid": "8d893317-b319-4c70-a7e6-f403c2ba9d16"
   },
   "CB|2027-08-31": {
     "title": "Consumer Confidence (CB)",
@@ -1229,7 +1240,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "a3dcaf6b-14ec-41cb-ad33-39e3dcd944f5"
+    "uid": "1005bd9c-ab1f-426d-9f41-f6b443a8cedd"
   },
   "CB|2027-09-28": {
     "title": "Consumer Confidence (CB)",
@@ -1240,7 +1251,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "318d77e1-25ad-4fe1-9ac2-d7712ad154d1"
+    "uid": "52c4804d-6149-4496-8d8e-db2a436269a3"
   },
   "CB|2027-10-26": {
     "title": "Consumer Confidence (CB)",
@@ -1251,7 +1262,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "c913f748-0f38-4a08-b573-8630a06f64fb"
+    "uid": "eec7942b-c387-4d47-b68d-9622e701a58d"
   },
   "CB|2027-11-30": {
     "title": "Consumer Confidence (CB)",
@@ -1262,7 +1273,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "e15537c2-c6e2-4fc1-aaf1-61a9c8a5fea5"
+    "uid": "ec823783-03ce-4e5d-9870-011817b4fc33"
   },
   "CB|2027-12-28": {
     "title": "Consumer Confidence (CB)",
@@ -1273,7 +1284,7 @@
     "previous": "",
     "source": "Conference Board",
     "country": "US",
-    "uid": "30b9e956-0cd9-497c-9510-f17a4d654872"
+    "uid": "9f4a0edb-4362-43ac-860a-bcfeaa51e991"
   },
   "UOM|Prelim|2027-01-08": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1284,7 +1295,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "ab94c928-9272-46cb-8fd9-5876a4690445"
+    "uid": "8bd6c9d1-b72f-4d75-991f-09010ae8accb"
   },
   "UOM|Final|2027-01-22": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1295,7 +1306,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "957ef865-baca-412a-a3e3-ae5b20bb82a7"
+    "uid": "f5ef3076-3c05-440a-b5a4-2b24f8da2af4"
   },
   "UOM|Prelim|2027-02-12": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1306,7 +1317,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "12a5228c-ef6c-496e-aa3f-493c6fec22ad"
+    "uid": "4bf57338-5ba2-4497-a7bf-d3df2680cca7"
   },
   "UOM|Final|2027-02-26": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1317,7 +1328,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "3c522d95-7505-44fc-b12e-2690e8055a15"
+    "uid": "284d3bc7-8995-4937-a0d9-7d1de3992325"
   },
   "UOM|Prelim|2027-03-12": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1328,7 +1339,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "10aaf351-b0b3-45d9-9d3a-7bf2cd2c602d"
+    "uid": "f0a6e386-5637-4e7f-8af7-4b6f76b1137a"
   },
   "UOM|Final|2027-03-26": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1339,7 +1350,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "031ce665-7354-4558-994d-9e70cbd844f5"
+    "uid": "9e119b02-5820-4661-b293-7ff7f120abda"
   },
   "UOM|Prelim|2027-04-09": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1350,7 +1361,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "3b3c5f49-4e6a-4b70-aed4-298ef989bf3f"
+    "uid": "727be546-e323-4dc0-aede-af37889cb765"
   },
   "UOM|Final|2027-04-23": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1361,7 +1372,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "ef869277-665d-40ea-ab15-c9b038514d1d"
+    "uid": "9eec106a-b99f-4110-914c-95d2d5adf7f2"
   },
   "UOM|Prelim|2027-05-14": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1372,7 +1383,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "e46a4028-07db-4a93-8597-806a9cc1a3a0"
+    "uid": "bbdd54fe-5ffb-450c-bfde-db6c0eb09e27"
   },
   "UOM|Final|2027-05-28": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1383,7 +1394,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "02fe4caa-af19-4769-b2d4-b6fd064b4520"
+    "uid": "61603525-264f-4ae3-a655-0c5f86b9823e"
   },
   "UOM|Prelim|2027-06-11": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1394,7 +1405,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "c5f3d2d3-c545-4e3f-8d51-38c57cf30725"
+    "uid": "9e43f767-8e37-42bb-b810-86b248534c0c"
   },
   "UOM|Final|2027-06-25": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1405,7 +1416,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "d8081835-b6d2-4026-9a85-d25b5cc1b6f3"
+    "uid": "68081504-5495-42fb-a3af-44c767184484"
   },
   "UOM|Prelim|2027-07-09": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1416,7 +1427,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "0d7cc145-7499-4bce-b61b-d3fa90191d7a"
+    "uid": "f3fdc0a2-69da-47e8-a0d1-40b9b4c02f94"
   },
   "UOM|Final|2027-07-23": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1427,7 +1438,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "22ca4049-1d72-4a6f-9b17-34e0352cdc73"
+    "uid": "66e695c6-4122-4a5f-b151-97f11e135865"
   },
   "UOM|Prelim|2027-08-13": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1438,7 +1449,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "ee17198e-c221-457a-a45d-65c050d7a0b1"
+    "uid": "a57b11cb-bba2-4454-899c-f36042a3b435"
   },
   "UOM|Final|2027-08-27": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1449,7 +1460,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "0d04bb58-8c18-4b1e-a594-9b3cf25e47b5"
+    "uid": "8b2ee347-1877-46f6-91f4-c5adb4d47953"
   },
   "UOM|Prelim|2027-09-10": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1460,7 +1471,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "00402446-a141-4d4c-a645-3bd4d016fbe7"
+    "uid": "88bd1a9a-afb3-4d6c-b606-a672bf72f0f7"
   },
   "UOM|Final|2027-09-24": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1471,7 +1482,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "dbedb6d3-07be-407c-8da1-232a1c65a8c7"
+    "uid": "57d6cbe4-f441-486b-9e53-7f999aad8cba"
   },
   "UOM|Prelim|2027-10-08": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1482,7 +1493,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "d9eba7c7-b86e-41a3-8c66-98d600deb312"
+    "uid": "c6592a9b-b2cf-40d5-b871-abc96640b93e"
   },
   "UOM|Final|2027-10-22": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1493,7 +1504,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "ca114697-9fb6-4729-a8ee-a3ed2ae7d8ad"
+    "uid": "db21ba95-1aa4-4960-8059-e1c4301d2c0d"
   },
   "UOM|Prelim|2027-11-12": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1504,7 +1515,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "af121718-ad4a-46d1-809b-c96c106ec9ea"
+    "uid": "4d3527d1-1e35-439e-a7ac-0db9a7f6aa71"
   },
   "UOM|Final|2027-11-26": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1515,7 +1526,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "3b9fb7d6-54eb-4c01-a94d-790bb6ca25d8"
+    "uid": "46314b1a-1de9-4ae3-8a31-1e8e51d95c3b"
   },
   "UOM|Prelim|2027-12-10": {
     "title": "Consumer Sentiment UoM (Prelim)",
@@ -1526,7 +1537,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "e7bd058c-776f-46ab-8710-48e226496c19"
+    "uid": "e4ebe127-4072-4216-9a9d-028a18e7a1e1"
   },
   "UOM|Final|2027-12-24": {
     "title": "Consumer Sentiment UoM (Final)",
@@ -1537,7 +1548,7 @@
     "previous": "",
     "source": "U of Michigan",
     "country": "US",
-    "uid": "f5811da7-48cf-4a81-8e58-83488614fe62"
+    "uid": "fb1a53fb-1e71-4a7b-a207-8f285d1db0db"
   },
   "BOK|2027-01-21": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1548,7 +1559,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "06a165c4-af3e-476c-a688-7d4549091ca7"
+    "uid": "2ae7f67b-3803-4417-8730-6496a1543a9a"
   },
   "BOK|2027-02-18": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1559,7 +1570,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "40747941-c70d-4a1f-9737-86acd8f62c86"
+    "uid": "8519699c-5458-49b0-9ae6-a16e63532560"
   },
   "BOK|2027-04-15": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1570,7 +1581,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "d0ae2c28-0914-4143-93d7-1933ddc52ae9"
+    "uid": "d41cb15f-d551-436c-bda6-46f6a9818b8b"
   },
   "BOK|2027-05-20": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1581,7 +1592,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "4926169c-e964-45cd-b6b0-8e9aa9c0349d"
+    "uid": "d92791af-6df9-477f-a1cc-d2f9ed15e309"
   },
   "BOK|2027-07-15": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1592,7 +1603,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "c41a566d-218f-4a27-9bc3-6304f5a89661"
+    "uid": "05748ac8-c6b4-498b-a5ee-3339716cc28b"
   },
   "BOK|2027-08-19": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1603,7 +1614,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "bf9844e1-2edb-443a-81df-94d40ac8bcb6"
+    "uid": "46f2a773-6c3d-420c-8449-01ab15c0c37e"
   },
   "BOK|2027-10-21": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1614,7 +1625,7 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "8efc7cb4-90f2-4533-89fa-2089063b7a52"
+    "uid": "1baa4e5b-e7eb-4b27-98c5-e979dd99c17a"
   },
   "BOK|2027-11-18": {
     "title": "\ud83c\uddf0\ud83c\uddf7 BOK Interest Rate Decision",
@@ -1625,29 +1636,18 @@
     "previous": "",
     "source": "Bank of Korea",
     "country": "KR",
-    "uid": "0e1d7383-750b-4446-9906-49480f5c4242"
+    "uid": "c2aec12b-deed-4d37-ab9c-32d3083a2aac"
   },
-  "EARN|005930.KS|202701|yf": {
+  "EARN|005930.KS|202701|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Electronics Earnings",
     "impact": "High",
-    "dt_utc": "2027-01-27T10:00:00+00:00",
+    "dt_utc": "2027-01-29T07:00:00+00:00",
     "all_day": false,
     "forecast": "",
     "previous": "",
-    "source": "Yahoo Finance",
+    "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "5d37b169-ef7c-4191-8904-4d2f83f0178e"
-  },
-  "EARN|373220.KS|202701|yf": {
-    "title": "\ud83c\uddf0\ud83c\uddf7 LG Energy Solution Earnings",
-    "impact": "High",
-    "dt_utc": "2027-01-28T10:00:00+00:00",
-    "all_day": false,
-    "forecast": "",
-    "previous": "",
-    "source": "Yahoo Finance",
-    "country": "KR",
-    "uid": "fc485370-7793-4b2b-98d3-b6d0d36a8bdb"
+    "uid": "10c3fd43-512e-4377-85ea-5c0074c41ce1"
   },
   "EARN|005930.KS|202704|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Electronics Earnings",
@@ -1658,7 +1658,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "b4c97c6c-699c-45c6-a411-6e4029157e2e"
+    "uid": "481bd51b-1fb0-4c7f-8639-1b9e1bc12193"
   },
   "EARN|005930.KS|202707|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Electronics Earnings",
@@ -1669,7 +1669,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "73b42d5c-b94b-44b7-b29c-c3fb51eda810"
+    "uid": "2ce4b13a-1978-4dfb-9296-21dfd7197ccf"
   },
   "EARN|005930.KS|202710|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Electronics Earnings",
@@ -1680,7 +1680,18 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "21c0695d-f3fe-4247-8aba-bc18f0d7b5ab"
+    "uid": "d867393b-9286-439a-aa16-6616cbd0ad6b"
+  },
+  "EARN|000660.KS|202701|fallback": {
+    "title": "\ud83c\uddf0\ud83c\uddf7 SK Hynix Earnings",
+    "impact": "High",
+    "dt_utc": "2027-01-22T07:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Calculated (approx)",
+    "country": "KR",
+    "uid": "dd4314a6-6554-4e98-9ac5-d671aff10c7e"
   },
   "EARN|000660.KS|202704|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 SK Hynix Earnings",
@@ -1691,7 +1702,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "a8f656d1-625a-4a1e-99ff-721d2da4cc45"
+    "uid": "dbaa6a39-29cb-4a94-89e5-e238ffabf411"
   },
   "EARN|000660.KS|202707|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 SK Hynix Earnings",
@@ -1702,7 +1713,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "dfbef2d3-683b-4feb-9c98-93477bfa6382"
+    "uid": "3ab640ca-1d17-48e9-9177-5346771c0644"
   },
   "EARN|000660.KS|202710|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 SK Hynix Earnings",
@@ -1713,7 +1724,18 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "a7c5d2de-46df-4da8-9d6c-63d9174ce789"
+    "uid": "285cd4ae-71ad-44a9-beb3-44ae5608b2d1"
+  },
+  "EARN|373220.KS|202701|fallback": {
+    "title": "\ud83c\uddf0\ud83c\uddf7 LG Energy Solution Earnings",
+    "impact": "High",
+    "dt_utc": "2027-01-28T07:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Calculated (approx)",
+    "country": "KR",
+    "uid": "b8ac1b3b-4cc2-49dc-85fa-923be315c370"
   },
   "EARN|373220.KS|202704|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 LG Energy Solution Earnings",
@@ -1724,7 +1746,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "2b57fe07-a4b7-43c6-9c03-44230a3e5f66"
+    "uid": "4151b2b9-c78e-4016-9e0a-db3bde928d8c"
   },
   "EARN|373220.KS|202707|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 LG Energy Solution Earnings",
@@ -1735,7 +1757,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "386bf5e7-eafb-4e8b-af08-c5fb9f1f5b33"
+    "uid": "8844802b-1517-49eb-90cd-dcebd5d93770"
   },
   "EARN|373220.KS|202710|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 LG Energy Solution Earnings",
@@ -1746,7 +1768,18 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "44ac3071-b257-443a-a7c4-ccc9b6b41af1"
+    "uid": "dbf5114c-133d-4ace-b72c-214ed87cfa54"
+  },
+  "EARN|005380.KS|202701|fallback": {
+    "title": "\ud83c\uddf0\ud83c\uddf7 Hyundai Motor Earnings",
+    "impact": "High",
+    "dt_utc": "2027-01-27T06:00:00+00:00",
+    "all_day": false,
+    "forecast": "",
+    "previous": "",
+    "source": "Calculated (approx)",
+    "country": "KR",
+    "uid": "9404f87a-a0ce-4cd3-b825-ff0417310806"
   },
   "EARN|005380.KS|202704|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Hyundai Motor Earnings",
@@ -1757,7 +1790,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "608651f2-f119-4864-999d-e2a0f4a168b0"
+    "uid": "c7b07368-bed6-4fbb-afeb-e40260ae2448"
   },
   "EARN|005380.KS|202707|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Hyundai Motor Earnings",
@@ -1768,7 +1801,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "c80c5407-e5a2-47ce-97a6-ce204fbb1167"
+    "uid": "d8124d60-8d46-4193-a80c-bf5d21099b15"
   },
   "EARN|005380.KS|202710|fallback": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Hyundai Motor Earnings",
@@ -1779,7 +1812,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "4e0b2a7d-221a-44db-9c9a-85b4faa59350"
+    "uid": "7f3c9c55-1fb9-4920-a01b-3ad68cc9aa5c"
   },
   "EARN|005930.KS|202701|prelim": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Prelim Results (\uc7a0\uc815\uc2e4\uc801)",
@@ -1790,7 +1823,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "3a5652bb-277b-4a9d-bed9-e079cb748d15"
+    "uid": "150611cc-069a-4c36-b0af-51bfce4f60ca"
   },
   "EARN|005930.KS|202704|prelim": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Prelim Results (\uc7a0\uc815\uc2e4\uc801)",
@@ -1801,7 +1834,7 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "fe9f9f7c-2e2a-4332-beba-466ee6e098b7"
+    "uid": "3e95cbc0-0fa2-45c6-afe2-9dabd4a289a8"
   },
   "EARN|005930.KS|202707|prelim": {
     "title": "\ud83c\uddf0\ud83c\uddf7 Samsung Prelim Results (\uc7a0\uc815\uc2e4\uc801)",
@@ -1812,6 +1845,6 @@
     "previous": "",
     "source": "Calculated (approx)",
     "country": "KR",
-    "uid": "9668a153-5b40-4a96-8b1f-620d3e9f56f2"
+    "uid": "60516709-7f8f-4936-aba8-a5f5efd2967c"
   }
 }
